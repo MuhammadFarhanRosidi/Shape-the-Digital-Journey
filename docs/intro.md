@@ -1,47 +1,48 @@
 ---
-sidebar_position: 1
+sidebar_position: 3
 ---
 
-# Tutorial Intro
+# Pengenalan Web Development
 
-Let's discover **Docusaurus in less than 5 minutes**.
+---
 
-## Getting Started
+## Apa sih Web Development itu?
 
-Get started by **creating a new site**.
+_Web development_ itu proses bikin, ngatur, dan nge-maintain **website/web app** supaya bisa diakses sama semua orang lewat internet.  
+Kayak kamu buka YouTube, Shopee, atau e-learning: itu semua hasil kerja web dev.
 
-Or **try Docusaurus immediately** with **[docusaurus.new](https://docusaurus.new)**.
+---
 
-### What you'll need
+## Ruang Lingkup Web Development
 
-- [Node.js](https://nodejs.org/en/download/) version 18.0 or above:
-  - When installing Node.js, you are recommended to check all checkboxes related to dependencies.
+Web development bisa dibagi jadi dua bagian utama:
 
-## Generate a new site
+---
 
-Generate a new Docusaurus site using the **classic template**.
+### 1. Frontend (Tampilan Depan)
 
-The classic template will automatically be added to your project after you run the command:
+![Frontend vs Backend ilustrasi](../static/img/fe-vs-be.png)  
+_Sumber gambar: [Backend vs Frontend – Understanding the Role of a Full Stack Developer](https://blog.eduonix.com/2024/09/backend-vs-frontend-understanding-the-role-of-a-full-stack-developer/?utm_source=chatgpt.com), Eduonix Blog_
 
-```bash
-npm init docusaurus@latest my-website classic
-```
+**Definisi & Contoh:**
 
-You can type this command into Command Prompt, Powershell, Terminal, or any other integrated terminal of your code editor.
+Frontend itu adalah bagian dari website atau aplikasi yang langsung berinteraksi sama pengguna (user interface)
 
-The command also installs all necessary dependencies you need to run Docusaurus.
+- Bagian yang langsung dilihat dan digunakan user (UI/UX).
+- Contoh: tombol, layout, warna, animasi, responsive design.
+- Tools: **HTML**, **CSS**, **JavaScript**, plus frameworks/library kayak React, Vue, Angular.
 
-## Start your site
+---
 
-Run the development server:
+### 2. Backend (Bagian Dapur — server & logika)
 
-```bash
-cd my-website
-npm run start
-```
+![Backend ilustrasi](../static/img/backend.png)  
+_Sumber gambar: [Backend vs Frontend – Understanding the Role of a Full Stack Developer](https://v1.scrimba.com/articles/frontend-backend-or-fullstack/), Scrimba Articles_
 
-The `cd` command changes the directory you're working with. In order to work with your newly created Docusaurus site, you'll need to navigate the terminal there.
+**Definisi & Contoh:**
 
-The `npm run start` command builds your website locally and serves it through a development server, ready for you to view at http://localhost:3000/.
+Backend adalah bagian dari web development yang berjalan di sisi server, bertugas mengatur logika aplikasi, mengelola database, dan menyediakan data untuk ditampilkan di frontend.
 
-Open `docs/intro.md` (this page) and edit some lines: the site **reloads automatically** and displays your changes.
+- Bagian “di balik layar” yang ngurus logika, database, server, dan komunikasi antara server & frontend.
+- Contoh: saat login, nyimpen data, tarik data postingan, keamanan data.
+- Tools: Node.js, Python, PHP, Go, framework seperti Express, Django, Laravel, dll.
